@@ -101,7 +101,6 @@ LiveLingo supports multiple translation backends:
 
 | Provider | Config Value | Notes |
 |----------|-------------|-------|
-| Mock | `mock` | Returns original text (for testing without API) |
 | Lingo | `lingo` | Uses [Lingo.dev](https://lingo.dev) API for real translations |
 
 Set `TRANSLATION_PROVIDER` in your `.env.local`.
