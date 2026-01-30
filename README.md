@@ -56,12 +56,12 @@ NEXT_PUBLIC_SUPABASE_URL=https://your-project.supabase.co
 NEXT_PUBLIC_SUPABASE_ANON_KEY=your-anon-key
 SUPABASE_SERVICE_ROLE_KEY=your-service-role-key
 
-# Translation Provider (mock | google | openai)
-TRANSLATION_PROVIDER=mock
+# Translation Provider (mock | lingo)
+TRANSLATION_PROVIDER=lingo
 
-# Optional: Real translation APIs
-GOOGLE_TRANSLATE_API_KEY=your-key
-OPENAI_API_KEY=your-key
+# Lingo.dev API (Required if TRANSLATION_PROVIDER=lingo)
+# Get from: https://lingo.dev/dashboard
+LINGO_API_KEY=your-lingo-api-key
 ```
 
 ### 4. Run Development Server
@@ -101,7 +101,8 @@ LiveLingo supports multiple translation backends:
 
 | Provider | Config Value | Notes |
 |----------|-------------|-------|
-| Mock | `mock` | Adds language flags for demo purposes |
+| Mock | `mock` | Returns original text (for testing without API) |
+| Lingo | `lingo` | Uses [Lingo.dev](https://lingo.dev) API for real translations |
 | Google | `google` | Requires `GOOGLE_TRANSLATE_API_KEY` |
 | OpenAI | `openai` | Requires `OPENAI_API_KEY`, uses GPT-4o-mini |
 
@@ -148,7 +149,7 @@ npx vercel
 
 - **Frontend**: Next.js 15, React 19, Tailwind CSS
 - **Backend**: Supabase (PostgreSQL, Auth, Realtime)
-- **Translation**: Mock / Google / OpenAI providers
+- **Translation**: Lingo / Google / OpenAI / Mock
 - **Styling**: CSS Variables, Glassmorphism, Animations
 
 ## 📝 License
