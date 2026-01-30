@@ -103,8 +103,6 @@ LiveLingo supports multiple translation backends:
 |----------|-------------|-------|
 | Mock | `mock` | Returns original text (for testing without API) |
 | Lingo | `lingo` | Uses [Lingo.dev](https://lingo.dev) API for real translations |
-| Google | `google` | Requires `GOOGLE_TRANSLATE_API_KEY` |
-| OpenAI | `openai` | Requires `OPENAI_API_KEY`, uses GPT-4o-mini |
 
 Set `TRANSLATION_PROVIDER` in your `.env.local`.
 
@@ -149,7 +147,7 @@ npx vercel
 
 - **Frontend**: Next.js 15, React 19, Tailwind CSS
 - **Backend**: Supabase (PostgreSQL, Auth, Realtime)
-- **Translation**: Lingo / Google / OpenAI / Mock
+- **Translation**: [Lingo.dev](https://lingo.dev) API
 - **Styling**: CSS Variables, Glassmorphism, Animations
 
 ## 📝 License
